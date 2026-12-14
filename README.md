@@ -54,7 +54,7 @@ Fill in the exact GPIO pins you used on your ESP32-S3-DevKitC-1:
 
 ## 6. Working Project Demo Video
 
-(https://github.com/user-attachments/assets/e455aaa6-8690-4688-a7b0-a24b120ece84)
+https://github.com/user-attachments/assets/e455aaa6-8690-4688-a7b0-a24b120ece84
 
 ---
 
