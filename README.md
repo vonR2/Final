@@ -48,7 +48,7 @@ Fill in the exact GPIO pins you used on your ESP32-S3-DevKitC-1:
 
 ## 5. Circuit Photo
 
-![Working Breadboard Circuit]**`(images/20261213_185348.jpg)
+![Working Breadboard Circuit]**`  images/20261213_185348.jpg
 
 ---
 
