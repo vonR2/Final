@@ -46,7 +46,7 @@ This project is a Smart Authentification System built on a ESP32-S3. The system 
 
 ## 5. Circuit Photo
 
-![Working Breadboard Circuit] images/20261213_185348.jpg
+![Working Breadboard Circuit](images/20261213_185348.jpg)
 
 ---
 
