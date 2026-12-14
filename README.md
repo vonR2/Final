@@ -39,8 +39,6 @@ Fill in the exact GPIO pins you used on your ESP32-S3-DevKitC-1:
 
 ## 4. Firmware Architecture (Multi-File HAL)
 
-Briefly list the `.h` and `.c` files inside your `main/` folder and what each module handles:
-
 - `main/main.c` — `Drives the system startup, main loop, PIN verification and the Idle / Access Granted / Access Denied / Clear states with their LCD and LED timing.`
 - `main/[keypad_hal.h / .c]` — `Contains the 4×4 keypad GPIO initialization, row/column scanning with debounce (one key per press), and RGB LED colour helpers (Red, Green, Blue, Clear).`
 - `main/[i2c_devices.h / .c]` — `This file initializes the shared I²C master on GPIO 38/37, bus scan, MPU-6050 wake-up and 14-byte information read (Accel, Gyro, Temp), and the LCD1602 driver`
