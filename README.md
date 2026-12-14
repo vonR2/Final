@@ -68,6 +68,6 @@ Fill in the exact GPIO pins you used on your ESP32-S3-DevKitC-1:
 
 ## 8. Quick Test Summary & Reflection
 
-- **Tests Passed:** `Every test was passed, see further detailed information in 'Student_Project_Worksheet_Fall2026' in LEA submissions.`
+- **Tests Passed:** `Every test was passed, see further detailed information in 'Student_Project_Worksheet_Fall2026-M' in LEA submissions.`
 - **Biggest Challenge Solved:** `The biggest challenged I encountered while building this project was the Keypad. It would print the wrong characters on the LCD display and no matter how much I tried to change the GPIO layout the wrong character would still be detected. So, I printed each GPIO pair of the keypad('2' = rows: GPIO18, columns: GPIO6) and used that information to re-code its logic using a table I found online of the same model of keypad with the correct ascending/descending GPIO pinouts on the ESP32.`
 - **Key Takeaway:** `What I can takeaway from this is that splitting firmare into a multi-file HAL structure is really good for troubleshooting since I could finish one file handling I2C logic and only test that file on its own before adding everything into main which saved some headache from working on one big file.  Another is the MOSSFET level shifting using the 2N7000 and, the fact that you can connect two different devices on a I2C wire despite operating at different voltages by using pull ups on each side with a common ground.`
