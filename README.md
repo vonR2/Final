@@ -20,8 +20,6 @@ This project is a Smart Authentification System built on a ESP32-S3. The system 
 
 ## 3. Hardware Components & GPIO Pinout
 
-Fill in the exact GPIO pins you used on your ESP32-S3-DevKitC-1:
-
 | Component | Pin / Signal | ESP32-S3 GPIO | Power / Notes |
 | :--- | :--- | :--- | :--- |
 | **Shared I²C Bus** | SDA (3.3 V side) | `GPIO 38` | Shared by MPU-6050 (`0x68`) & 2N7000 Level Shifter (`SDA_3V3`) |
